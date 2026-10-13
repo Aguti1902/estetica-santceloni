@@ -10,7 +10,7 @@ export default function TrustStrip() {
   const list = items[lang]
 
   return (
-    <div style={{ background: '#0d0d0d', padding: '1.1rem 0', overflow: 'hidden' }}>
+    <div style={{ background: '#1f1814', padding: '1.1rem 0', overflow: 'hidden' }}>
       <div className="container">
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '1rem' }}>
           {list.map((item, i) => (

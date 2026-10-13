@@ -11,7 +11,7 @@ export default function Hero() {
       <div style={{ display: 'flex', width: '100%', flexDirection: 'row' }}>
 
         {/* Columna izquierda — texto */}
-        <div style={{ flex: '0 0 50%', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: 'clamp(3rem, 8vw, 6rem) clamp(2rem, 6vw, 5rem) clamp(3rem, 8vw, 6rem) clamp(2rem, 6vw, 5rem)', background: '#fff', borderRight: '1px solid #e8e8e8', position: 'relative' }} className="hero-left">
+        <div style={{ flex: '0 0 50%', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: 'clamp(3rem, 8vw, 6rem) clamp(2rem, 6vw, 5rem) clamp(3rem, 8vw, 6rem) clamp(2rem, 6vw, 5rem)', background: '#fff', borderRight: '1px solid #d4c2ad', position: 'relative' }} className="hero-left">
 
           {/* Badge */}
           <motion.div
@@ -48,7 +48,7 @@ export default function Hero() {
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
             transition={{ duration: 0.6, delay: 0.35 }}
-            style={{ display: 'block', width: '48px', height: '1.5px', background: '#0d0d0d', marginBottom: '2rem', transformOrigin: 'left' }}
+            style={{ display: 'block', width: '48px', height: '1.5px', background: '#1f1814', marginBottom: '2rem', transformOrigin: 'left' }}
           />
 
           {/* Descripción */}
@@ -56,7 +56,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#6b7280', maxWidth: '380px', marginBottom: '2.5rem' }}
+            style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#5c4030', maxWidth: '380px', marginBottom: '2.5rem' }}
           >
             {t.hero.subheadline}
           </motion.p>
@@ -81,7 +81,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.6 }}
-            style={{ display: 'flex', gap: '2.5rem', paddingTop: '2rem', borderTop: '1px solid #e8e8e8', flexWrap: 'wrap' }}
+            style={{ display: 'flex', gap: '2.5rem', paddingTop: '2rem', borderTop: '1px solid #d4c2ad', flexWrap: 'wrap' }}
           >
             {[
               { val: t.hero.stat1, label: t.hero.stat1Label },
@@ -89,7 +89,7 @@ export default function Hero() {
               { val: t.hero.stat3, label: t.hero.stat3Label },
             ].map((s, i) => (
               <div key={i}>
-                <div style={{ fontFamily: 'var(--font-serif)', fontSize: '2rem', fontWeight: 600, color: '#0d0d0d', lineHeight: 1 }}>{s.val}</div>
+                <div style={{ fontFamily: 'var(--font-serif)', fontSize: '2rem', fontWeight: 600, color: '#1f1814', lineHeight: 1 }}>{s.val}</div>
                 <div className="label" style={{ marginTop: '6px' }}>{s.label}</div>
               </div>
             ))}
@@ -101,7 +101,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.3 }}
-          style={{ flex: '0 0 50%', position: 'relative', background: '#f5f5f5', overflow: 'hidden' }}
+          style={{ flex: '0 0 50%', position: 'relative', background: '#f2ebe3', overflow: 'hidden' }}
           className="hero-right hidden lg:block"
         >
           <img
@@ -117,16 +117,16 @@ export default function Hero() {
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 1, duration: 0.5 }}
-            style={{ position: 'absolute', top: '2.5rem', left: '-1px', background: '#fff', borderTop: '1.5px solid #e8e8e8', borderRight: '1.5px solid #e8e8e8', borderBottom: '1.5px solid #e8e8e8', padding: '1rem 1.25rem', display: 'flex', alignItems: 'center', gap: '12px' }}
+            style={{ position: 'absolute', top: '2.5rem', left: '-1px', background: '#fff', borderTop: '1.5px solid #d4c2ad', borderRight: '1.5px solid #d4c2ad', borderBottom: '1.5px solid #d4c2ad', padding: '1rem 1.25rem', display: 'flex', alignItems: 'center', gap: '12px' }}
           >
-            <div style={{ width: '36px', height: '36px', background: '#0d0d0d', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <div style={{ width: '36px', height: '36px', background: '#1f1814', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
               <svg width="16" height="16" fill="none" stroke="#fff" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
               </svg>
             </div>
             <div>
-              <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#0d0d0d' }}>Médicos certificados</div>
-              <div style={{ fontSize: '0.65rem', color: '#a3a3a3', marginTop: '2px', letterSpacing: '0.04em' }}>Equipo especializado</div>
+              <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#1f1814' }}>Médicos certificados</div>
+              <div style={{ fontSize: '0.65rem', color: '#9a7355', marginTop: '2px', letterSpacing: '0.04em' }}>Equipo especializado</div>
             </div>
           </motion.div>
 
@@ -135,7 +135,7 @@ export default function Hero() {
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 1.2, duration: 0.5 }}
-            style={{ position: 'absolute', bottom: '3rem', right: '-1px', background: '#0d0d0d', borderTop: '1.5px solid #333', borderLeft: '1.5px solid #333', borderBottom: '1.5px solid #333', padding: '1rem 1.25rem' }}
+            style={{ position: 'absolute', bottom: '3rem', right: '-1px', background: '#1f1814', borderTop: '1.5px solid #333', borderLeft: '1.5px solid #333', borderBottom: '1.5px solid #333', padding: '1rem 1.25rem' }}
           >
             <div style={{ display: 'flex', gap: '3px', marginBottom: '6px' }}>
               {[1,2,3,4,5].map(i => (

@@ -24,7 +24,7 @@ export default function CtaBanner() {
   const c = content[lang]
 
   return (
-    <section style={{ background: '#0d0d0d', padding: 'clamp(5rem, 10vw, 8rem) 0', position: 'relative', overflow: 'hidden' }}>
+    <section style={{ background: '#1f1814', padding: 'clamp(5rem, 10vw, 8rem) 0', position: 'relative', overflow: 'hidden' }}>
       {/* Líneas decorativas */}
       <div style={{ position: 'absolute', top: 0, left: '50%', width: '1px', height: '100%', background: 'rgba(255,255,255,0.06)' }} />
 

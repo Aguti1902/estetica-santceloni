@@ -30,7 +30,7 @@ export default function ServicesHighlight() {
         </div>
 
         {/* Grid */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5px', background: '#e8e8e8' }} className="services-highlight-grid">
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5px', background: '#d4c2ad' }} className="services-highlight-grid">
           {services.map((service, i) => (
             <ServiceCard key={service.id} service={service} index={i} lang={lang} />
           ))}
@@ -54,7 +54,7 @@ function ServiceCard({ service, index, lang }) {
       initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-40px' }} transition={{ delay: (index % 3) * 0.08 }}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      style={{ background: hovered ? '#0d0d0d' : '#fff', transition: 'background 0.3s' }}
+      style={{ background: hovered ? '#1f1814' : '#fff', transition: 'background 0.3s' }}
     >
       <Link to={`/servicios/${service.slug}`} style={{ textDecoration: 'none', display: 'flex', flexDirection: 'column', height: '100%' }}>
         {service.image && (
@@ -63,13 +63,13 @@ function ServiceCard({ service, index, lang }) {
           </div>
         )}
         <div style={{ padding: '1.5rem' }}>
-          <div style={{ fontSize: '0.6rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: hovered ? 'rgba(255,255,255,0.4)' : '#a3a3a3', marginBottom: '0.75rem', transition: 'color 0.3s' }}>
+          <div style={{ fontSize: '0.6rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: hovered ? 'rgba(255,255,255,0.4)' : '#9a7355', marginBottom: '0.75rem', transition: 'color 0.3s' }}>
             {service.categoryLabel}
           </div>
-          <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.2rem', fontWeight: 600, color: hovered ? '#fff' : '#0d0d0d', lineHeight: 1.2, marginBottom: '0.5rem', transition: 'color 0.3s' }}>
+          <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.2rem', fontWeight: 600, color: hovered ? '#fff' : '#1f1814', lineHeight: 1.2, marginBottom: '0.5rem', transition: 'color 0.3s' }}>
             {service.name}
           </h3>
-          <div style={{ fontSize: '0.65rem', fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: hovered ? 'rgba(255,255,255,0.5)' : '#a3a3a3', marginTop: 'auto', paddingTop: '1rem', transition: 'color 0.3s' }}>
+          <div style={{ fontSize: '0.65rem', fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: hovered ? 'rgba(255,255,255,0.5)' : '#9a7355', marginTop: 'auto', paddingTop: '1rem', transition: 'color 0.3s' }}>
             {lang === 'es' ? 'Ver tratamiento' : 'Veure tractament'} →
           </div>
         </div>

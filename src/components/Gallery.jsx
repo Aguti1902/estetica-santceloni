@@ -18,7 +18,7 @@ export default function Gallery() {
   const [lightbox, setLightbox] = useState(null)
 
   return (
-    <section id="galeria" style={{ background: '#0d0d0d', padding: 'clamp(5rem, 10vw, 7rem) 0' }}>
+    <section id="galeria" style={{ background: '#1f1814', padding: 'clamp(5rem, 10vw, 7rem) 0' }}>
       <div className="container">
 
         {/* Header */}

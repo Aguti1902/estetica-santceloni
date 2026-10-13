@@ -27,7 +27,7 @@ export default function WhyUs() {
             {/* Stat flotante */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }}
-              style={{ position: 'absolute', bottom: '2rem', right: '-2rem', background: '#0d0d0d', padding: '1.5rem 2rem', border: '1px solid #333' }}
+              style={{ position: 'absolute', bottom: '2rem', right: '-2rem', background: '#1f1814', padding: '1.5rem 2rem', border: '1px solid #333' }}
               className="hidden md:block"
             >
               <div style={{ fontFamily: 'var(--font-serif)', fontSize: '2.5rem', fontWeight: 600, color: '#fff', lineHeight: 1 }}>98%</div>
@@ -37,7 +37,7 @@ export default function WhyUs() {
             {/* Puntos decorativos */}
             <div style={{ position: 'absolute', top: '-1rem', left: '-1rem', display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '8px' }} className="hidden md:grid">
               {Array.from({ length: 25 }).map((_, i) => (
-                <div key={i} style={{ width: '3px', height: '3px', background: '#e8e8e8' }} />
+                <div key={i} style={{ width: '3px', height: '3px', background: '#d4c2ad' }} />
               ))}
             </div>
           </motion.div>
@@ -54,7 +54,7 @@ export default function WhyUs() {
             >{t.whyUs.title}</motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
-              style={{ fontSize: '0.95rem', color: '#6b7280', lineHeight: 1.7, marginBottom: '2.5rem' }}
+              style={{ fontSize: '0.95rem', color: '#5c4030', lineHeight: 1.7, marginBottom: '2.5rem' }}
             >{t.whyUs.subtitle}</motion.p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
@@ -64,12 +64,12 @@ export default function WhyUs() {
                   initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-20px' }} transition={{ delay: i * 0.07 }}
                   style={{ display: 'flex', gap: '1.25rem', padding: '1.25rem 0', borderBottom: '1px solid #f0f0f0', alignItems: 'flex-start' }}
                 >
-                  <div style={{ width: '28px', height: '28px', background: '#0d0d0d', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '2px' }}>
+                  <div style={{ width: '28px', height: '28px', background: '#1f1814', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '2px' }}>
                     <span style={{ color: '#fff', fontFamily: 'var(--font-serif)', fontSize: '0.8rem', fontWeight: 600 }}>{String(i + 1).padStart(2, '0')}</span>
                   </div>
                   <div>
-                    <h3 style={{ fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.05em', color: '#0d0d0d', marginBottom: '4px', textTransform: 'uppercase' }}>{feature.title}</h3>
-                    <p style={{ fontSize: '0.85rem', color: '#6b7280', lineHeight: 1.6 }}>{feature.desc}</p>
+                    <h3 style={{ fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.05em', color: '#1f1814', marginBottom: '4px', textTransform: 'uppercase' }}>{feature.title}</h3>
+                    <p style={{ fontSize: '0.85rem', color: '#5c4030', lineHeight: 1.6 }}>{feature.desc}</p>
                   </div>
                 </motion.div>
               ))}
