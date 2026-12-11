@@ -68,7 +68,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.5 }}
             style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginBottom: '3.5rem' }}
           >
-            <Link to="/contacto" className="btn-dark">
+            <Link to="/reservar" className="btn-dark">
               {t.hero.cta1} <Arrow />
             </Link>
             <Link to="/servicios" className="btn-ghost">

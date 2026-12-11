@@ -264,7 +264,7 @@ export default function Header() {
               onMouseEnter={e => { e.currentTarget.style.borderColor = '#1f1814'; e.currentTarget.style.color = '#1f1814' }}
               onMouseLeave={e => { e.currentTarget.style.borderColor = '#d4c2ad'; e.currentTarget.style.color = '#5c4030' }}
             >{t.nav.lang}</button>
-            <Link to="/contacto" className="btn-dark" style={{ padding: '10px 24px', fontSize: '0.7rem' }}>
+            <Link to="/reservar" className="btn-dark" style={{ padding: '10px 24px', fontSize: '0.7rem' }}>
               {t.nav.cta}
             </Link>
           </div>
@@ -340,7 +340,7 @@ export default function Header() {
                     {lang === 'es' ? link.labelEs : link.labelCa}
                   </Link>
                 ))}
-                <Link to="/contacto" className="btn-dark" style={{ marginTop: '1.5rem', justifyContent: 'center', padding: '14px', display: 'flex' }}>
+                <Link to="/reservar" className="btn-dark" style={{ marginTop: '1.5rem', justifyContent: 'center', padding: '14px', display: 'flex' }}>
                   {t.nav.cta}
                 </Link>
               </div>

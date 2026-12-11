@@ -162,8 +162,8 @@ export default function ServiceDetailPage() {
                   <div style={{ fontSize: '0.6rem', color: 'rgba(255,255,255,0.35)', letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: '4px' }}>Precio</div>
                   <div style={{ fontSize: '0.9rem', color: '#fff', fontWeight: 600 }}>{service.price}</div>
                 </div>
-                <Link to="/contacto" className="btn-light" style={{ width: '100%', justifyContent: 'center' }}>
-                  {lang === 'es' ? 'Pedir cita' : 'Demanar cita'}
+                <Link to={`/reservar?tratamiento=${encodeURIComponent(service.name.toLowerCase())}`} className="btn-light" style={{ width: '100%', justifyContent: 'center' }}>
+                  {lang === 'es' ? 'Reservar cita' : 'Reservar cita'}
                   <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                   </svg>

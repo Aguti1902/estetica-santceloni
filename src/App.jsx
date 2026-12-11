@@ -15,6 +15,7 @@ const ServiceDetailPage = lazy(() => import('./pages/ServiceDetailPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
 const GalleryPage = lazy(() => import('./pages/GalleryPage'))
 const ContactPage = lazy(() => import('./pages/ContactPage'))
+const BookingPage = lazy(() => import('./pages/BookingPage'))
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'))
 const AvisoLegalPage = lazy(() => import('./pages/AvisoLegalPage'))
 const PoliticaCookiesPage = lazy(() => import('./pages/PoliticaCookiesPage'))
@@ -62,6 +63,8 @@ export default function App() {
               <Route path="sobre-nosotros" element={<AboutPage />} />
               <Route path="galeria" element={<GalleryPage />} />
               <Route path="contacto" element={<ContactPage />} />
+              <Route path="reservar" element={<BookingPage />} />
+              <Route path="reservar-cita" element={<BookingPage />} />
               <Route path="politica-privacitat" element={<PrivacyPage />} />
               <Route path="politica-privacidad" element={<PrivacyPage />} />
               <Route path="aviso-legal" element={<AvisoLegalPage />} />

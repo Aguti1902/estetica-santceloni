@@ -1,0 +1,60 @@
+/* Reserva online · mismo lenguaje que el resto de la web: serif, tonos cálidos, esquinas rectas */
+.bk { background: var(--cream); min-height: 70vh; padding-bottom: clamp(4rem, 8vw, 6rem); }
+.bk-hero { max-width: 760px; margin: 0 auto; padding: clamp(8rem, 14vw, 10rem) 1.5rem 2.5rem; text-align: center; }
+.bk-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--warm-400); font-weight: 600; margin-bottom: 1rem; }
+.bk-sub { margin-top: 1rem; color: var(--warm-600); font-size: 1rem; line-height: 1.6; }
+.bk-wrap { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.bk-wrap > * { min-width: 0; }
+.bk-steps { list-style: none; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 8px; }
+.bk-steps li { display: flex; align-items: center; gap: 8px; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--warm-400); padding: 6px 12px; }
+.bk-steps li span { width: 22px; height: 22px; display: grid; place-items: center; border: 1px solid var(--warm-200); font-size: 0.7rem; }
+.bk-steps li.on { color: var(--black); font-weight: 600; }
+.bk-steps li.on span { background: var(--black); border-color: var(--black); color: #fff; }
+.bk-steps li.ok span { background: var(--warm-100); border-color: var(--warm-100); }
+.bk-card { background: #fff; border: 1px solid var(--warm-100); padding: clamp(1.25rem, 3vw, 2rem); }
+.bk-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.bk-h { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 400; line-height: 1.2; margin-bottom: 1rem; text-transform: none; }
+.bk-row .bk-h { margin-bottom: 0; }
+.bk-card > .bk-row { margin-bottom: 1rem; }
+.bk-link { background: none; border: 0; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--warm-400); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.bk-area { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--warm-400); font-weight: 600; margin: 0.5rem 0 0.75rem; }
+.bk-group + .bk-group { margin-top: 1.25rem; }
+.bk-services { display: grid; gap: 8px; }
+.bk-service { text-align: left; background: var(--warm-50); border: 1px solid var(--warm-100); padding: 14px 16px; cursor: pointer; display: grid; gap: 4px; transition: border-color .15s, background .15s; font: inherit; color: inherit; }
+.bk-service:hover, .bk-service:focus-visible { border-color: var(--black); background: #fff; outline: none; }
+.bk-service strong { font-weight: 600; font-size: 0.95rem; }
+.bk-desc { font-size: 0.85rem; color: var(--warm-600); line-height: 1.45; }
+.bk-meta { font-size: 0.78rem; color: var(--warm-400); }
+.bk-picked { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.95rem; }
+.bk-picked span { color: var(--warm-400); }
+.bk-days { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+.bk-day { flex: 0 0 58px; height: 68px; display: grid; place-items: center; align-content: center; gap: 2px; border: 1px solid var(--warm-100); background: var(--warm-50); cursor: pointer; font: inherit; color: inherit; }
+.bk-day span { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--warm-400); }
+.bk-day strong { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; line-height: 1; }
+.bk-day:disabled { opacity: .35; cursor: not-allowed; }
+.bk-day.on { background: var(--black); border-color: var(--black); color: #fff; }
+.bk-day.on span { color: var(--warm-200); }
+.bk-day:focus-visible, .bk-time:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.bk-times { margin-top: 1rem; }
+.bk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 6px; }
+.bk-time { height: 42px; border: 1px solid var(--warm-200); background: #fff; cursor: pointer; font: inherit; font-size: 0.9rem; font-variant-numeric: tabular-nums; color: inherit; transition: background .15s, color .15s; }
+.bk-time:hover { background: var(--black); color: #fff; border-color: var(--black); }
+.bk-muted { color: var(--warm-600); font-size: 0.9rem; line-height: 1.5; margin-top: 0.5rem; }
+.bk-form { display: grid; gap: 14px; }
+.bk-form label { display: grid; gap: 6px; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--warm-600); font-weight: 500; }
+.bk-form input:not([type=checkbox]), .bk-form textarea { font: inherit; font-size: 0.95rem; text-transform: none; letter-spacing: 0; color: var(--black); border: 1px solid var(--warm-200); background: var(--warm-50); padding: 12px 14px; border-radius: 0; }
+.bk-form input:focus, .bk-form textarea:focus { outline: none; border-color: var(--black); background: #fff; }
+.bk-form .bk-chk { display: flex; gap: 10px; align-items: flex-start; text-transform: none; letter-spacing: 0; font-size: 0.88rem; font-weight: 400; color: var(--black); line-height: 1.45; cursor: pointer; }
+.bk-chk input { margin-top: 3px; accent-color: var(--black); width: 16px; height: 16px; flex: none; }
+.bk-chk a { color: var(--accent); }
+.bk-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
+.bk-error { color: #b3261e; font-size: 0.9rem; background: #fdf1ef; border: 1px solid #f3c9c3; padding: 10px 12px; }
+.bk-submit { justify-content: center; width: 100%; margin-top: 4px; }
+.bk-submit:disabled { opacity: .6; cursor: wait; }
+.bk-done { text-align: center; display: grid; gap: 10px; justify-items: center; }
+.bk-check { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--black); color: #fff; font-size: 1.4rem; margin-bottom: 4px; }
+.bk-fallback { display: grid; gap: 10px; }
+.bk-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+.bk-loading { height: 120px; background: linear-gradient(90deg, var(--warm-50), #fff, var(--warm-50)); background-size: 200% 100%; animation: bkpulse 1.2s infinite linear; }
+@keyframes bkpulse { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .bk-loading { animation: none; } }
